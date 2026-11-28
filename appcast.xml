@@ -6,6 +6,18 @@
     <description>Updates for the AtemStatus Mac app</description>
     <language>en</language>
     <item>
+      <title>1.8</title>
+      <pubDate>Sat, 28 Nov 2026 21:08:39 +0100</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Shows a Blackmagic Web Presenter's stream: state, running time, bitrate, cache, video format and destination, over the network or straight over USB (no Blackmagic software needed). Keeps the stream's health (drops, time off air, average and lowest bitrate, a 90-second graph) and notifies you when the stream drops, recovers or stops. Turn it on in Settings → Web Presenter.]]></description>
+      <enclosure url="https://github.com/steijehillewaert/AtemStatus-releases/releases/download/v1.8/AtemStatus-1.8.zip"
+                 length="1657329"
+                 type="application/octet-stream"
+                 sparkle:edSignature="Z7CPdMqQ1uwnnCj4jebCIup6akBDsdnoO22PdmLERxZTY1m70ff/TM/ry9fV9ftSPEd9QGcMxmLrlnBfU6MTDQ=="/>
+    </item>
+    <item>
       <title>1.7</title>
       <pubDate>Wed, 09 Sep 2026 21:04:02 +0200</pubDate>
       <sparkle:version>18</sparkle:version>
